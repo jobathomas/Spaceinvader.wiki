@@ -1,0 +1,2 @@
+* In the first iteration of the high score system, the idea was to create a list, add the previous score to the list and render the max of that list to the screen surface (in the menu function) 
+* However, with each restart, this list will continue growing in size infinitely, taking up memory. 
